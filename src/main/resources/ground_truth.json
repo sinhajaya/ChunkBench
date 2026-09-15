@@ -1,0 +1,269 @@
+[
+  {
+    "id": "photo-01",
+    "query": "What actually provides the electrons that replace those lost by chlorophyll during oxygenic photosynthesis?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Light-dependent reactions",
+    "expected_snippet": "The chlorophyll molecule ultimately regains the electron it lost when a water molecule is split in a process called photolysis, which releases oxygen."
+  },
+  {
+    "id": "photo-02",
+    "query": "Why does photosynthesis produce oxygen?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Overview",
+    "expected_snippet": "The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting."
+  },
+  {
+    "id": "photo-03",
+    "query": "Is green light the most effective wavelength for photosynthesis in green plants?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Light-dependent reactions",
+    "expected_snippet": "The non-absorbed part of the light spectrum is what gives photosynthetic organisms their color (e.g., green plants, red algae, purple bacteria) and is the least effective for photosynthesis in the respective organisms."
+  },
+  {
+    "id": "photo-04",
+    "query": "What happens to the electron during the light-dependent reactions before NADPH is produced?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Light-dependent reactions",
+    "expected_snippet": "This electron is taken up by a modified form of chlorophyll called pheophytin, which passes the electron to a quinone molecule, starting the flow of electrons down an electron transport chain that leads to the ultimate reduction of NADP to NADPH."
+  },
+  {
+    "id": "photo-05",
+    "query": "How does photosynthesis generate ATP without directly using light to synthesize ATP?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Z scheme",
+    "expected_snippet": "An ATP synthase enzyme uses that chemiosmotic potential to make ATP during photophosphorylation"
+  },
+  {
+    "id": "photo-06",
+    "query": "What is the key difference between cyclic and non-cyclic light reactions?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Z scheme",
+    "expected_snippet": "The cyclic reaction is similar to that of the non-cyclic but differs in that it generates only ATP, and no reduced NADP (NADPH) is created."
+  },
+  {
+    "id": "photo-07",
+    "query": "How efficient is photosynthesis in typical plants at converting light into chemical energy?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Efficiency",
+    "expected_snippet": "Plants usually convert light into chemical energy with a photosynthetic efficiency of 3–6%."
+  },
+  {
+    "id": "photo-08",
+    "query": "What limits photosynthetic efficiency in real plants?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Efficiency",
+    "expected_snippet": "Actual plants' photosynthetic efficiency varies with the frequency of the light being converted, light intensity, temperature, and proportion of carbon dioxide in the atmosphere, and can vary from 0.1% to 8%."
+  },
+  {
+    "id": "photo-09",
+    "query": "Why can RuBisCO reduce photosynthetic productivity instead of always helping carbon fixation?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Carbon dioxide levels and photorespiration",
+    "expected_snippet": "RuBisCO, the enzyme that captures carbon dioxide in the light-independent reactions, has a binding affinity for both carbon dioxide and oxygen."
+  },
+  {
+    "id": "photo-10",
+    "query": "What is the consequence when RuBisCO binds oxygen instead of carbon dioxide?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Carbon dioxide levels and photorespiration",
+    "expected_snippet": "This process, called photorespiration, uses energy, but does not produce sugars."
+  },
+  {
+    "id": "photo-11",
+    "query": "How much carbon is recovered during the salvage pathway of photorespiration?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Carbon dioxide levels and photorespiration",
+    "expected_snippet": "Salvaging glycolate is an energetically expensive process that uses the glycolate pathway, and only 75% of the carbon is returned to the Calvin-Benson cycle as 3-phosphoglycerate."
+  },
+  {
+    "id": "photo-12",
+    "query": "How much energy does global photosynthesis capture compared with human civilization's total power consumption?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Overview",
+    "expected_snippet": "The average rate of energy captured by global photosynthesis is approximately 130 terawatts, which is about eight times the total power consumption of human civilization."
+  },
+  {
+    "id": "photo-13",
+    "query": "What pigment absorbs light in the first stage of photosynthesis?",
+    "source_doc": "photosynthesis.pdf",
+    "source_section": "Light-dependent reactions",
+    "expected_snippet": "In the first stage, light-dependent reactions or light reactions capture\nthe energy of light and use it to make the hydrogen carrier NADPH and the energy-storage molecule ATP."
+
+  },
+  {
+    "id": "internet-01",
+    "query": "What problem did packet switching solve compared with traditional telephone circuit switching?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "Packet switching",
+    "expected_snippet": "It provides better bandwidth utilization than traditional circuit-switching used for telephony"
+  },
+  {
+    "id": "internet-02",
+    "query": "Why was a distributed network considered important for military communications?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "Packet switching",
+    "expected_snippet": "The technology was considered vulnerable for strategic and military use because there were no alternative paths for the communication in case of a broken link."
+  },
+  {
+    "id": "internet-03",
+    "query": "Who independently developed packet switching for computer networks in the United Kingdom?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "Packet switching",
+    "expected_snippet": "Donald Davies, at the National Physical Laboratory in the United Kingdom, independently developed a similar proposal"
+  },
+  {
+    "id": "internet-04",
+    "query": "What important networking principle emerged from Donald Davies' work?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "NPL network",
+    "expected_snippet": "thus inventing what came to be known as the end-to-end principle"
+  },
+  {
+    "id": "internet-05",
+    "query": "When and where was the first ARPANET link established?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "ARPANET",
+    "expected_snippet": "The first ARPANET link was established between the Network Measurement Center at the University of California, Los Angeles (UCLA) and the NLS system at Stanford Research Institute (SRI)"
+  },
+  {
+    "id": "internet-06",
+    "query": "What happened when the first ARPANET message was transmitted?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "ARPANET",
+    "expected_snippet": "We typed the G, and the system crashed"
+  },
+  {
+    "id": "internet-07",
+    "query": "Was the Internet created by a single country or through international collaboration?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "Overview",
+    "expected_snippet": "arose from research and development in the United States and involved international collaboration"
+  },
+  {
+    "id": "internet-08",
+    "query": "What technologies marked the beginnings of the Internet beyond ARPANET itself?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "TCP/IP goes global",
+    "expected_snippet": "the emergence of architecture such as the Domain Name System, and the adoption of TCP/IP"
+  },
+  {
+    "id": "internet-09",
+    "query": "When did commercial Internet service providers first emerge according to the page?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "TCP/IP goes global",
+    "expected_snippet": "Commercial Internet service providers (ISPs) emerged in 1989 in the United States and Australia."
+  },
+  {
+    "id": "internet-10",
+    "query": "What was the World Wide Web's original conceptual purpose?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "Rise of the global Internet, Web 1.0",
+    "expected_snippet": "linking hypertext documents into an information system, accessible from any node on the network."
+  },
+  {
+    "id": "internet-11",
+    "query": "How rapidly did the Internet take over global telecommunications?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "Rise of the global Internet, Web 1.0",
+    "expected_snippet": "it only communicated 1% of the information flowing through two-way telecommunications networks in the year 1993, 51% by 2000, and more than 97% by 2007."
+  },
+  {
+    "id": "internet-12",
+    "query": "Why did researchers in the 2000s believe the existing Internet architecture might be inadequate?",
+    "source_doc": "history_of_the_internet.pdf",
+    "source_section": "Future Internet initiatives",
+    "expected_snippet": "the current Internet and its legacy protocols were inadequate to support the exponential increase in traffic and the integration of mobile technologies."
+  },
+  {
+    "id": "internet-13",
+    "query": "When was the first ARPANET message sent?",
+    "source_doc": "History_of_the_Internet.pdf",
+    "source_section": "ARPANET",
+    "expected_snippet": "at 22:30 hours on October 29, 1969"
+  },
+  {
+    "id": "ai-01",
+    "query": "What is the fundamental goal of an AI system according to the modern agent-based definition?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "Introduction",
+    "expected_snippet": "take actions that maximise their chances of achieving defined goals."
+  },
+  {
+    "id": "ai-02",
+    "query": "Has AI always been dominated by machine learning and neural networks?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "History",
+    "expected_snippet": "No established unifying theory or paradigm has guided AI research for most of its history."
+  },
+  {
+    "id": "ai-03",
+    "query": "What caused the major acceleration of AI after 2012?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "History",
+    "expected_snippet": "graphics processing units (GPUs) started being used to accelerate neural networks"
+  },
+  {
+    "id": "ai-04",
+    "query": "What caused deep learning's breakthrough besides new algorithms?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "Deep learning",
+    "expected_snippet": "the increase in computer power and the availability of vast amounts of training data"
+  },
+  {
+    "id": "ai-05",
+    "query": "Is it fully understood why deep learning performs so well across many applications?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "Deep learning",
+    "expected_snippet": "The reason that deep learning performs so well in so many applications is not known as of 2021."
+  },
+  {
+    "id": "ai-06",
+    "query": "Why did symbolic AI struggle with commonsense reasoning?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "Symbolic AI and its limits",
+    "expected_snippet": "The symbolic approach failed on many tasks that humans solve easily, such as learning, recognising an object or commonsense reasoning."
+  },
+  {
+    "id": "ai-07",
+    "query": "What does Moravec's paradox reveal about AI difficulty?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "Symbolic AI and its limits",
+    "expected_snippet": "high-level \"intelligent\" tasks were easy for AI, but low level \"instinctive\" tasks were extremely difficult."
+  },
+  {
+    "id": "ai-08",
+    "query": "Why can modern statistical AI systems be difficult to explain?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "Symbolic AI and its limits",
+    "expected_snippet": "it can be difficult or impossible to understand why a modern statistical AI program made a particular decision."
+  },
+  {
+    "id": "ai-09",
+    "query": "Can machine learning systems become biased even when developers do not intentionally introduce bias?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "Algorithmic bias and fairness",
+    "expected_snippet": "Machine learning applications can be biased if they learn from biased data."
+  },
+  {
+    "id": "ai-10",
+    "query": "Where can algorithmic bias cause serious real-world harm?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "Algorithmic bias and fairness",
+    "expected_snippet": "medicine, finance, recruitment, housing or policing"
+  },
+  {
+    "id": "ai-11",
+    "query": "What does generative AI actually learn from its training data?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "Generative AI",
+    "expected_snippet": "These models learn the underlying patterns and structures of their training data"
+  },
+  {
+    "id": "ai-12",
+    "query": "Has AI historically experienced periods where funding and enthusiasm declined sharply?",
+    "source_doc": "artificial_intelligence.pdf",
+    "source_section": "History",
+    "expected_snippet": "periods of disappointment and loss of funding, known as AI winters."
+  }
+]
