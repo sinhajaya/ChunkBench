@@ -1,0 +1,218 @@
+[
+  {
+    "id": "photo-q1",
+    "query": "What pigment absorbs light in photosynthesis?",
+    "expected_snippet": "chlorophyll",
+    "why_hybrid_should_win": "exact technical term — BM25 strongly rewards the literal match, while dense retrieval may return broader chunks about photosynthesis"
+  },
+  {
+    "id": "photo-q2",
+    "query": "What process splits water during oxygenic photosynthesis?",
+    "expected_snippet": "photolysis",
+    "why_hybrid_should_win": "rare technical term — BM25 benefits strongly from the exact term while dense retrieval may return general light-dependent reaction content"
+  },
+  {
+    "id": "photo-q3",
+    "query": "Why is oxygen released during photosynthesis?",
+    "expected_snippet": "water splitting",
+    "why_hybrid_should_win": "semantic question with an important causal relationship — dense retrieval helps connect oxygen release with water splitting, while BM25 anchors on oxygen and photosynthesis"
+  },
+  {
+    "id": "photo-q4",
+    "query": "What molecule is reduced to produce NADPH?",
+    "expected_snippet": "NADP",
+    "why_hybrid_should_win": "rare biochemical terminology — BM25 is particularly effective because NADP and NADPH are highly discriminative literal terms"
+  },
+  {
+    "id": "photo-q5",
+    "query": "What is the role of ATP synthase in photosynthesis?",
+    "expected_snippet": "An ATP synthase enzyme uses that chemiosmotic potential to make ATP",
+    "why_hybrid_should_win": "requires connecting ATP synthase with chemiosmosis and photophosphorylation; dense retrieval captures the concept while BM25 reinforces the exact biochemical terms"
+  },
+  {
+    "id": "photo-q6",
+    "query": "What does cyclic photophosphorylation produce?",
+    "expected_snippet": "it generates only ATP",
+    "why_hybrid_should_win": "exact terminology matters — BM25 can strongly match cyclic photophosphorylation and ATP, while dense retrieval provides contextual confirmation"
+  },
+  {
+    "id": "photo-q7",
+    "query": "How efficient are plants at converting light into chemical energy?",
+    "expected_snippet": "3–6%",
+    "why_hybrid_should_win": "numeric fact — BM25 can retrieve the exact efficiency section while dense retrieval may return related but less precise discussion"
+  },
+  {
+    "id": "photo-q8",
+    "query": "What factors affect photosynthetic efficiency?",
+    "expected_snippet": "light intensity, temperature, and proportion of carbon dioxide in the atmosphere",
+    "why_hybrid_should_win": "combines several concepts; dense retrieval helps identify the relevant efficiency discussion while BM25 rewards the distinctive terms"
+  },
+  {
+    "id": "photo-q9",
+    "query": "Why can RuBisCO bind oxygen instead of carbon dioxide?",
+    "expected_snippet": "RuBisCO, the enzyme that captures carbon dioxide in the light-independent reactions, has a binding affinity",
+    "why_hybrid_should_win": "conceptual query involving a specific enzyme and competing substrates; hybrid retrieval combines exact enzyme matching with semantic understanding"
+  },
+  {
+    "id": "photo-q10",
+    "query": "What is photorespiration and does it produce sugar?",
+    "expected_snippet": "This process, called photorespiration, uses energy, but does not produce sugars.",
+    "why_hybrid_should_win": "dense retrieval helps connect photorespiration with its consequence, while BM25 strongly anchors on the rare term 'photorespiration'"
+  },
+  {
+    "id": "photo-q11",
+    "query": "How much carbon is returned to the Calvin-Benson cycle during photorespiration salvage?",
+    "expected_snippet": "only 75% of the carbon is returned to the Calvin-Benson cycle as 3-phosphoglycerate",
+    "why_hybrid_should_win": "multi-term biochemical and numeric query — exact terminology benefits BM25 while dense retrieval helps connect the salvage pathway with carbon recovery"
+  },
+  {
+    "id": "photo-q12",
+    "query": "How much energy does global photosynthesis capture compared with human civilization?",
+    "expected_snippet": "approximately 130 terawatts, which is about eight times the total power consumption of human civilization",
+    "why_hybrid_should_win": "numeric comparison with distinctive terminology — BM25 is strong for exact facts while dense retrieval helps locate the broader global-energy discussion"
+  },
+  {
+    "id": "internet-q1",
+    "query": "What does ARPANET stand for?",
+    "expected_snippet": "Advanced Research Projects Agency (ARPA)",
+    "why_hybrid_should_win": "exact acronym expansion — BM25 rewards literal keyword matching, while dense retrieval may drift toward generic early-internet history"
+  },
+  {
+    "id": "internet-q2",
+    "query": "What is packet switching?",
+    "expected_snippet": "packet switching",
+    "why_hybrid_should_win": "exact technical concept — BM25 provides strong lexical matching while dense retrieval may return broader networking discussions"
+  },
+  {
+    "id": "internet-q3",
+    "query": "Who independently developed packet switching in the United Kingdom?",
+    "expected_snippet": "Donald Davies",
+    "why_hybrid_should_win": "proper name plus rare technical concept — BM25 is particularly effective at exact entity matching"
+  },
+  {
+    "id": "internet-q4",
+    "query": "What networking principle emerged from Donald Davies' work?",
+    "expected_snippet": "the end-to-end principle",
+    "why_hybrid_should_win": "rare named networking principle — BM25 benefits from the exact phrase while dense retrieval provides semantic context"
+  },
+  {
+    "id": "internet-q5",
+    "query": "Where was the first ARPANET link established?",
+    "expected_snippet": "The first ARPANET link was established between the Network Measurement Center at the University of California, Los Angeles (UCLA)",
+    "why_hybrid_should_win": "requires retrieval of multiple named entities; BM25 helps with exact institution names while dense retrieval captures the relationship between them"
+  },
+  {
+    "id": "internet-q6",
+    "query": "What happened during the first attempt to send a message over ARPANET?",
+    "expected_snippet": "we typed the G, and the system crashed",
+    "why_hybrid_should_win": "specific historical event — dense retrieval helps locate the event while BM25 anchors on ARPANET and the message-related terms"
+  },
+  {
+    "id": "internet-q7",
+    "query": "Was the Internet created entirely in the United States?",
+    "expected_snippet": "involved international collaboration",
+    "why_hybrid_should_win": "semantic question requiring evidence scattered around the historical narrative; dense retrieval helps while BM25 anchors on international and collaboration terminology"
+  },
+  {
+    "id": "internet-q8",
+    "query": "What technologies helped establish the global Internet?",
+    "expected_snippet": "the emergence of architecture such as the Domain Name System, and the adoption of TCP/IP",
+    "why_hybrid_should_win": "multiple specific technologies — BM25 rewards DNS and TCP/IP literal matches while dense retrieval captures their historical relationship"
+  },
+  {
+    "id": "internet-q9",
+    "query": "When did commercial Internet service providers emerge?",
+    "expected_snippet": "1989 in the United States and Australia",
+    "why_hybrid_should_win": "specific date and geographic entities — lexical retrieval is strong for exact year/country matching while dense retrieval identifies the commercial-Internet context"
+  },
+  {
+    "id": "internet-q10",
+    "query": "What was the original purpose of the World Wide Web?",
+    "expected_snippet": "linking hypertext documents into an information system",
+    "why_hybrid_should_win": "semantic historical question — dense retrieval captures the conceptual purpose while BM25 reinforces distinctive terms such as hypertext and information system"
+  },
+  {
+    "id": "internet-q11",
+    "query": "What percentage of telecommunications information flowed through the Internet in 1993, 2000, and 2007?",
+    "expected_snippet": "it only communicated 1% of the information flowing through two-way telecommunications networks in the year 1993, 51% by 2000, and more than 97% of the telecommunicated information by 2007.",
+    "why_hybrid_should_win": "multiple exact numeric values — BM25 is highly valuable for precise number retrieval while dense retrieval finds the correct telecommunications-growth section"
+  },
+  {
+    "id": "internet-q12",
+    "query": "Why did researchers believe the existing Internet architecture would become inadequate?",
+    "expected_snippet": "the current Internet and its legacy protocols were inadequate to support the exponential increase in traffic and the integration of mobile technologies",
+    "why_hybrid_should_win": "causal reasoning question — dense retrieval helps identify the conceptual explanation while BM25 anchors on legacy protocols, traffic, and mobile technologies"
+  },
+  {
+    "id": "ai-q1",
+    "query": "What is the goal of an AI agent?",
+    "expected_snippet": "take actions that maximise their chances of achieving defined goals",
+    "why_hybrid_should_win": "semantic definition — dense retrieval is useful for matching agent-goal concepts while BM25 reinforces distinctive terms such as actions and goals"
+  },
+  {
+    "id": "ai-q2",
+    "query": "Has AI research always followed one unified theory or paradigm?",
+    "expected_snippet": "No established unifying theory or paradigm has guided AI research for most of its history.",
+    "why_hybrid_should_win": "negation and conceptual nuance — dense retrieval can find the historical discussion while BM25 helps retrieve the exact 'unifying theory' terminology"
+  },
+  {
+    "id": "ai-q3",
+    "query": "What hardware helped accelerate neural networks after 2012?",
+    "expected_snippet": "graphics processing units (GPUs)",
+    "why_hybrid_should_win": "exact acronym and hardware term — BM25 strongly rewards GPU/graphics processing units while dense retrieval may return general deep-learning history"
+  },
+  {
+    "id": "ai-q4",
+    "query": "What enabled the breakthrough of deep learning besides better algorithms?",
+    "expected_snippet": "the availability of vast amounts of training data",
+    "why_hybrid_should_win": "requires connecting multiple enabling factors; dense retrieval captures the relationship while BM25 matches computer power and training data"
+  },
+  {
+    "id": "ai-q5",
+    "query": "Why does deep learning work so well?",
+    "expected_snippet": "The reason that deep learning performs so well in so many applications is not known as of 2021.",
+    "why_hybrid_should_win": "important qualification and temporal constraint — dense retrieval finds the conceptual answer while BM25 helps match 'deep learning' and '2021'"
+  },
+  {
+    "id": "ai-q6",
+    "query": "What kinds of tasks were difficult for symbolic AI?",
+    "expected_snippet": "learning, recognising an object or commonsense reasoning",
+    "why_hybrid_should_win": "semantic comparison between AI capabilities; dense retrieval helps identify the limitation while BM25 anchors on symbolic AI and commonsense reasoning"
+  },
+  {
+    "id": "ai-q7",
+    "query": "What is Moravec's paradox?",
+    "expected_snippet": "high-level \"intelligent\" tasks were easy for AI, but low level \"instinctive\" tasks were extremely difficult",
+    "why_hybrid_should_win": "rare named concept — BM25 is excellent for the exact phrase 'Moravec's paradox', while dense retrieval helps explain its meaning"
+  },
+  {
+    "id": "ai-q8",
+    "query": "Why are modern statistical AI systems difficult to explain?",
+    "expected_snippet": "it can be difficult or impossible to understand why a modern statistical AI program made a particular decision",
+    "why_hybrid_should_win": "semantic explainability question — dense retrieval captures the concept while BM25 benefits from statistical AI and decision-related terms"
+  },
+  {
+    "id": "ai-q9",
+    "query": "Can machine learning become biased because of training data?",
+    "expected_snippet": "Machine learning applications can be biased if they learn from biased data.",
+    "why_hybrid_should_win": "short causal statement with strong lexical overlap; BM25 should retrieve the exact passage while dense retrieval provides semantic backup"
+  },
+  {
+    "id": "ai-q10",
+    "query": "Which real-world areas can be affected by algorithmic bias?",
+    "expected_snippet": "medicine, finance, recruitment, housing or policing",
+    "why_hybrid_should_win": "list retrieval — BM25 is strong at exact domain-term matching, while dense retrieval can locate broader algorithmic-bias discussions"
+  },
+  {
+    "id": "ai-q11",
+    "query": "What do generative AI models learn from their training data?",
+    "expected_snippet": "the underlying patterns and structures of their training data",
+    "why_hybrid_should_win": "semantic question about model learning — dense retrieval helps with conceptual similarity while BM25 anchors on generative AI and training data"
+  },
+  {
+    "id": "ai-q12",
+    "query": "What are AI winters?",
+    "expected_snippet": "periods of disappointment and loss of funding, known as AI winters",
+    "why_hybrid_should_win": "rare domain-specific phrase — BM25 strongly favors the exact term 'AI winters', while dense retrieval can provide surrounding historical context"
+  }
+]
